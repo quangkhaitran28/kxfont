@@ -6,13 +6,13 @@ A light font manager for Mac. Try any font before you install it, switch it on w
 
 **[Download for Mac](https://github.com/quangkhaitran28/kxfont/releases/latest/download/kXfont.dmg)** · Apple chip, macOS 12 or later · [Website](https://kxfont.kayxstudio.com) · [Privacy policy](https://kxfont.kayxstudio.com/privacy)
 
-The app itself is in Vietnamese.
+The app is in English and Vietnamese. Click the gear, then **Language**, to switch.
 
 ## Install
 
 1. Open `kXfont.dmg` and drag kXfont into **Applications**.
 2. Open kXfont. macOS will stop it the first time, because the app is not signed with a paid Apple Developer account. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
-3. In kXfont, click **Mở font…** and choose a folder of fonts.
+3. In kXfont, click **Open fonts…** and choose a folder of fonts.
 
 To check your download, compare its SHA-256 with the one on the [release page](https://github.com/quangkhaitran28/kxfont/releases/latest):
 
@@ -28,7 +28,8 @@ kXfont là app quản lý font nhẹ cho Mac. Bạn thử font trước khi cài
 
 1. Mở `kXfont.dmg`, kéo kXfont vào **Applications**.
 2. Mở kXfont. Lần đầu macOS sẽ chặn, vì app chưa ký bằng tài khoản Apple Developer trả phí. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới và bấm **Vẫn mở**.
-3. Trong kXfont, bấm **Mở font…** rồi chọn thư mục font.
+3. App mặc định là tiếng Anh. Muốn đổi sang tiếng Việt, bấm nút bánh răng → **Language** → **Tiếng Việt**.
+4. Bấm **Mở font…** rồi chọn thư mục font.
 
 Từ bản 0.3.0, kXfont tự báo khi có bản mới và cập nhật ngay trong app.
 

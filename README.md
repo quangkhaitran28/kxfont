@@ -2,7 +2,7 @@
 
 # kXfont
 
-A light font manager for Mac. Try any font before you install it, switch it on without installing it, and let folders such as Downloads bring in new fonts by themselves.
+A light font manager for Mac. Try any font before you install it, switch it on without installing it, and let folders such as Downloads bring in new fonts by themselves. Open an Illustrator, Photoshop or InDesign file and kXfont turns on the fonts it needs. Find fonts by name, by the shape of their letters or by likeness to one you already have.
 
 **[Download for Mac](https://github.com/quangkhaitran28/kxfont/releases/latest/download/kXfont.dmg)** · Apple chip, macOS 12 or later · [Website](https://kxfont.kayxstudio.com) · [Privacy policy](https://kxfont.kayxstudio.com/privacy)
 
@@ -24,7 +24,7 @@ From version 0.3.0, kXfont tells you about new versions and can update itself.
 
 ## Tiếng Việt
 
-kXfont là app quản lý font nhẹ cho Mac. Bạn thử font trước khi cài, bật font để dùng mà không cần cài, và để thư mục như Downloads tự đưa font mới vào app.
+kXfont là app quản lý font nhẹ cho Mac. Bạn thử font trước khi cài, bật font để dùng mà không cần cài, và để thư mục như Downloads tự đưa font mới vào app. Mở file Illustrator, Photoshop hay InDesign là kXfont tự bật font mà file cần. Tìm font theo tên, theo hình dáng chữ, hoặc tìm font giống một font bạn đang có.
 
 1. Mở `kXfont.dmg`, kéo kXfont vào **Applications**.
 2. Mở kXfont. Lần đầu macOS sẽ chặn, vì app chưa ký bằng tài khoản Apple Developer trả phí. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới và bấm **Vẫn mở**.
